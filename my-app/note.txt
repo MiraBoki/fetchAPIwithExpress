@@ -1,0 +1,86 @@
+=> Install React 
+
+npm create vite@latest
+my-app
+React 
+Javascript
+cd my-app
+npm install 
+npm run dev
+
+----------------------------------------------------------------------------------
+
+=> React Router 
+https://reactrouter.com/
+
+npm install react-router@latest (note : you can install from OS terminal as well)
+or 
+npm install react-router@version you want
+
+----------------------------------------------------------------------------------
+
+=> React Redux
+
+https://redux.js.org/
+
+1. install ( React-Redux = npm install react-redux )
+
+npm install @reduxjs/toolkit
+npm install redux
+
+or 
+
+npm install @reduxjs/toolkit react-redux
+
+----------------------------------------------------------------------------------
+
+Current Version = "react": "^19.1.0",   
+
+=====   If there's too many nested components we should use React Redux , React Hook is for smaller projects
+        react hook is easy to setup , react redux is complex to setup
+
+=> React Hook ( for a single component , built-in )
+    React v16.8
+    (just for Functional Components)
+
+    useState()
+    useEffect()
+    useContext()
+
+
+=> React Redux ( third-party library ) ( current version = "react-redux": "^9.2.0")
+    global state management
+
+    1. Store        =   to store at "Global State"
+    2. Actions      =   Function state describe what should happen
+    3. Reducers     =   create logic functions to change "State"
+    4. Dispatch     =   Mechanism to send actions to reducers 
+
+
+----------------------------------------------------------------------------------
+
+=> axios ( ^1.11.0 )
+
+https://axios-http.com/docs/intro 
+or 
+https://www.npmjs.com/
+https://www.npmjs.com/package/axios
+
+
+npm install axios
+
+----------------------------------------------------------------------------------
+
+
+=> Set Up Express API (backend)     ( "cors": "^2.8.5", "express": "^5.1.0" )
+
+mkdir expressapi
+cd expressapi
+npm init -y 
+npm install express cors 
+
+create server.js 
+
+node server.js
+   
+----------------------------------------------------------------------------------
